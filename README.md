@@ -62,17 +62,14 @@ The notebook creates multiple visual outputs to illuminate trends and relationsh
 
 ## How to Run
 
-### Option 1: Open the Notebook
+### Run in Google Colab
 
-1. Open `Screentime_vs_Mental_Wellness.ipynb` in VS Code or Jupyter.
-2. Run the notebook cells sequentially.
+1. Open Google Colab: https://colab.research.google.com/
+2. Upload `Screentime_vs_Mental_Wellness.ipynb`.
+3. Upload or mount the dataset file `ScreenTime vs MentalWellness.csv`.
+4. Run the notebook cells sequentially.
 
-### Option 2: Run locally via Python
-
-```bash
-python -m pip install pandas numpy matplotlib seaborn scipy
-python -m notebook Screentime_vs_Mental_Wellness.ipynb
-```
+> Tip: Use `files.upload()` in Colab or connect Google Drive if you want to persist the dataset between sessions.
 
 ## Recommended Next Steps
 
